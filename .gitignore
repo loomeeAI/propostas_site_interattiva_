@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+*.local
+*.log
+.DS_Store
+Eligo_Site_Interativo_Final.zip
+*.zip
+tmp/
+temp/
+.vercel/
